@@ -1,0 +1,14 @@
+{
+  "name": "crud-api",
+  "version": "1.0.0",
+  "description": "Simple CRUD API dengan class",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Ega",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

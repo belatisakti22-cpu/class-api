@@ -1,0 +1,34 @@
+### CREATE USER
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Ega Puspita",
+  "email": "ega@email.com"
+}
+
+### ==========================
+
+### GET ALL USER
+GET http://localhost:3000/users
+
+### ==========================
+
+### GET USER BY ID
+GET http://localhost:3000/users/1776088195500
+
+### ==========================
+
+### UPDATE USER
+PUT http://localhost:3000/users/1776088195500
+Content-Type: application/json
+
+{
+  "name": "Ega Puspita Update",
+  "email": "update@email.com"
+}
+
+### ==========================
+
+### DELETE USER
+DELETE http://localhost:3000/users/1776088195500
